@@ -42,7 +42,7 @@
       nixosModules.default = { pkgs, ... }: {
         systemd.tmpfiles.rules = [
           "d /opt 0755 root root -"
-          "L+ /opt/XMClib/XMC_Peripheral_Library_v2.1.16 - - - - ${self.packages.${pkgs.stdenv.hostPlatform.system}.xmclib}"
+          "L+ /opt/XMClib/ - - - - ${self.packages.${pkgs.stdenv.hostPlatform.system}.xmclib}"
         ];
       };
     };
